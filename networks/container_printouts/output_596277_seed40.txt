@@ -1,0 +1,1277 @@
+--- Installing dependencies ---
+--- Running main.py ---
+### STARTING EXPERIMENT ###
+Algorithm: MAPPO
+Experiment ID: mappo_lux_hasp_clusters_self_40avs_40
+Network: luxembourg_hesperange_small
+Environment seed: 44
+Algorithm config: config1_medium
+Environment config: clusters-eta-mask-one-hot
+Task config: selfish_40
+Requested route set: luxembourg_hesperange_small-default-kmeans-4
+Shuffle: False
+Device is:  cpu
+Route set: luxembourg_hesperange_small-default-kmeans-4
+[ClusteredRoutesLoader] Loaded 261 OD pairs across 4 action slots
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/mappo_lux_hasp_clusters_self_40avs_40/paths.csv
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/mappo_lux_hasp_clusters_self_40avs_40/routes.csv
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/mappo_lux_hasp_clusters_self_40avs_40/route.rou.xml
+[ClusteredRoutesLoader] Loaded action masks for 261 OD pairs from ../networks/luxembourg_hesperange_small/clustered_routes/luxembourg_hesperange_small-default-kmeans-4/luxembourg_hesperange_small_action_masks.csv
+[CONFIRMED] Environment variable exists: SUMO_HOME
+[SUCCESS] Added module directory: /usr/share/sumo/tools
+ Retrying in 1 seconds
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+
+    ----------------------------------------------------
+                    Agents in traffic
+    ----------------------------------------------------
+    Total agents           | 1693
+    Human agents           | 1693
+    AV agents              | 0
+    ----------------------------------------------------
+    
+Warning: Could not set locale to 'C'.
+Human learning:   0%|          | 0/10400 [00:00<?, ?it/s]pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 1/10400 [02:08<370:56:55, 128.42s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 2/10400 [03:48<323:07:25, 111.87s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1686' performs emergency braking on lane '-31884#3_0' with decel=9.00, wished=4.50, severity=1.00, time=2959.00.
+Human learning:   0%|          | 3/10400 [06:18<373:40:28, 129.39s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1454' performs emergency braking on lane '-31794#0_1' with decel=9.00, wished=4.50, severity=1.00, time=3478.00.
+Human learning:   0%|          | 4/10400 [08:24<369:48:23, 128.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 5/10400 [09:52<327:50:13, 113.54s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 6/10400 [10:47<270:35:16, 93.72s/it] Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 7/10400 [10:59<193:05:16, 66.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 8/10400 [11:14<144:53:29, 50.19s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '966' performs emergency braking on lane ':-9456_3_0' with decel=9.00, wished=4.50, severity=1.00, time=1659.00.
+Human learning:   0%|          | 9/10400 [11:30<114:02:15, 39.51s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 10/10400 [11:40<88:27:04, 30.65s/it]Human learning:   0%|          | 11/10400 [11:53<72:19:35, 25.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 12/10400 [12:09<64:34:32, 22.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 13/10400 [12:22<56:12:05, 19.48s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 14/10400 [12:32<48:19:41, 16.75s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 15/10400 [12:49<48:09:31, 16.69s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 16/10400 [12:59<42:40:37, 14.80s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 17/10400 [13:13<41:38:04, 14.44s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 18/10400 [13:46<57:50:42, 20.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 19/10400 [14:09<60:26:49, 20.96s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 20/10400 [14:20<51:30:34, 17.86s/it]Human learning:   0%|          | 21/10400 [14:36<49:54:00, 17.31s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '134' performs emergency braking on lane ':-13372_6_0' with decel=9.00, wished=4.50, severity=1.00, time=362.00.
+Human learning:   0%|          | 22/10400 [14:50<47:33:18, 16.50s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 23/10400 [15:01<42:32:31, 14.76s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1391' performs emergency braking on lane ':-28210_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Human learning:   0%|          | 24/10400 [15:14<40:58:55, 14.22s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 25/10400 [15:25<38:35:32, 13.39s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 26/10400 [15:41<40:21:29, 14.01s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 27/10400 [15:55<40:28:19, 14.05s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 28/10400 [16:06<37:29:38, 13.01s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 29/10400 [16:18<37:00:45, 12.85s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 30/10400 [16:29<34:55:10, 12.12s/it]Human learning:   0%|          | 31/10400 [16:42<35:40:00, 12.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 32/10400 [16:52<34:01:27, 11.81s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 33/10400 [17:03<33:12:24, 11.53s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 34/10400 [17:17<35:31:08, 12.34s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 35/10400 [17:28<33:57:32, 11.79s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 36/10400 [17:38<32:34:25, 11.31s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 37/10400 [17:51<34:31:52, 12.00s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 38/10400 [18:05<36:02:27, 12.52s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 39/10400 [18:17<35:41:48, 12.40s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1391' performs emergency braking on lane ':-28210_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 40/10400 [18:28<33:50:57, 11.76s/it]Human learning:   0%|          | 41/10400 [18:40<34:34:07, 12.01s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 42/10400 [18:51<33:28:34, 11.63s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 43/10400 [19:01<32:28:08, 11.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 44/10400 [19:16<35:27:57, 12.33s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 45/10400 [19:26<33:25:59, 11.62s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 46/10400 [19:41<36:35:56, 12.73s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 47/10400 [19:52<34:22:20, 11.95s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1689' performs emergency braking on lane '31794#6_0' with decel=9.00, wished=4.50, severity=1.00, time=2721.00.
+Human learning:   0%|          | 48/10400 [20:02<32:49:59, 11.42s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 49/10400 [20:13<33:07:46, 11.52s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 50/10400 [20:24<31:58:37, 11.12s/it]Human learning:   0%|          | 51/10400 [20:35<32:15:45, 11.22s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 52/10400 [20:45<30:58:49, 10.78s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 53/10400 [20:56<30:58:29, 10.78s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 54/10400 [21:06<30:26:24, 10.59s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 55/10400 [21:23<36:25:27, 12.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 56/10400 [21:35<35:42:32, 12.43s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 57/10400 [21:46<33:55:56, 11.81s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 58/10400 [21:56<32:35:13, 11.34s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 59/10400 [22:08<32:58:43, 11.48s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 60/10400 [22:18<31:54:12, 11.11s/it]Human learning:   1%|          | 61/10400 [22:28<31:12:15, 10.87s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 62/10400 [22:38<30:33:05, 10.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 63/10400 [22:48<30:05:56, 10.48s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 64/10400 [22:59<30:34:14, 10.65s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 65/10400 [23:10<30:16:18, 10.54s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 66/10400 [23:20<29:56:55, 10.43s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 67/10400 [23:31<30:32:52, 10.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 68/10400 [23:48<36:01:08, 12.55s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 69/10400 [24:02<37:21:46, 13.02s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 70/10400 [24:12<34:57:51, 12.19s/it]Human learning:   1%|          | 71/10400 [24:27<37:01:40, 12.91s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 72/10400 [24:37<34:47:04, 12.12s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1545' performs emergency braking on lane '31794#6_0' with decel=9.00, wished=4.50, severity=1.00, time=3037.00.
+Human learning:   1%|          | 73/10400 [24:52<36:41:03, 12.79s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 74/10400 [25:04<36:14:37, 12.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 75/10400 [25:17<36:25:30, 12.70s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 76/10400 [25:30<36:37:56, 12.77s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 77/10400 [25:42<36:18:00, 12.66s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 78/10400 [25:54<35:57:00, 12.54s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 79/10400 [26:05<34:18:13, 11.97s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 80/10400 [26:15<32:35:28, 11.37s/it]Human learning:   1%|          | 81/10400 [26:29<34:58:32, 12.20s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1391' performs emergency braking on lane '-31794#4_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Human learning:   1%|          | 82/10400 [26:39<33:09:14, 11.57s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 83/10400 [26:54<35:39:58, 12.45s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 84/10400 [27:04<33:36:10, 11.73s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 85/10400 [27:14<32:12:44, 11.24s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 86/10400 [27:24<31:25:26, 10.97s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 87/10400 [27:34<30:34:08, 10.67s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 88/10400 [27:46<31:43:51, 11.08s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 89/10400 [27:56<30:43:12, 10.73s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 90/10400 [28:06<29:57:20, 10.46s/it]Human learning:   1%|          | 91/10400 [28:16<29:32:15, 10.31s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 92/10400 [28:26<29:26:25, 10.28s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 93/10400 [28:36<29:09:12, 10.18s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 94/10400 [28:46<29:09:49, 10.19s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 95/10400 [28:56<29:06:17, 10.17s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 96/10400 [29:06<28:58:42, 10.12s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 97/10400 [29:21<32:49:12, 11.47s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 98/10400 [29:31<31:37:41, 11.05s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 99/10400 [29:45<33:56:11, 11.86s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 100/10400 [29:55<32:28:39, 11.35s/it]Warning: Vehicle '1391' performs emergency braking on lane ':-28210_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Human learning:   1%|          | 101/10400 [30:05<31:39:21, 11.07s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 102/10400 [30:19<34:07:05, 11.93s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 103/10400 [30:30<32:48:55, 11.47s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 104/10400 [30:40<31:37:17, 11.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 105/10400 [30:53<33:20:04, 11.66s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 106/10400 [31:07<35:15:06, 12.33s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 107/10400 [31:17<33:19:25, 11.66s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 108/10400 [31:27<31:37:17, 11.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 109/10400 [31:37<30:48:49, 10.78s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 110/10400 [31:47<30:30:59, 10.68s/it]Human learning:   1%|          | 111/10400 [31:58<30:43:19, 10.75s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 112/10400 [32:08<30:14:05, 10.58s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 113/10400 [32:20<31:22:17, 10.98s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1400' performs emergency braking on lane ':-13372_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2411.00.
+Human learning:   1%|          | 114/10400 [32:31<30:58:49, 10.84s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 115/10400 [32:46<34:28:34, 12.07s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 116/10400 [32:56<32:52:43, 11.51s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 117/10400 [33:05<31:13:17, 10.93s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 118/10400 [33:16<31:25:04, 11.00s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 119/10400 [33:27<30:34:44, 10.71s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 120/10400 [33:37<30:06:38, 10.54s/it]Human learning:   1%|          | 121/10400 [33:49<31:32:21, 11.05s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 122/10400 [34:04<34:52:31, 12.22s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 123/10400 [34:14<32:57:09, 11.54s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 124/10400 [34:25<32:18:01, 11.32s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 125/10400 [34:35<31:09:41, 10.92s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 126/10400 [34:47<32:41:39, 11.46s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 127/10400 [34:57<31:20:15, 10.98s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 128/10400 [35:10<32:36:31, 11.43s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|          | 129/10400 [35:20<31:26:37, 11.02s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 130/10400 [35:30<30:27:01, 10.67s/it]Human learning:   1%|▏         | 131/10400 [35:42<31:31:12, 11.05s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 132/10400 [35:52<30:40:54, 10.76s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 133/10400 [36:03<31:00:57, 10.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1400' performs emergency braking on lane ':-28210_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2411.00.
+Human learning:   1%|▏         | 134/10400 [36:14<31:22:23, 11.00s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 135/10400 [36:24<30:47:42, 10.80s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 136/10400 [36:40<34:32:14, 12.11s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 137/10400 [36:50<33:06:26, 11.61s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 138/10400 [37:00<32:02:32, 11.24s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '459' performs emergency braking on lane '31794#6_0' with decel=9.00, wished=4.50, severity=1.00, time=1157.00.
+Human learning:   1%|▏         | 139/10400 [37:30<47:21:49, 16.62s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 140/10400 [37:41<43:16:58, 15.19s/it]Human learning:   1%|▏         | 141/10400 [37:51<38:55:10, 13.66s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 142/10400 [38:02<36:08:36, 12.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 143/10400 [38:12<34:00:45, 11.94s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 144/10400 [38:22<32:30:06, 11.41s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 145/10400 [38:37<35:20:31, 12.41s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 146/10400 [38:47<33:23:26, 11.72s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 147/10400 [38:57<32:09:48, 11.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 148/10400 [39:08<31:24:07, 11.03s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 149/10400 [39:18<30:37:45, 10.76s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 150/10400 [39:28<30:11:58, 10.61s/it]Human learning:   1%|▏         | 151/10400 [39:38<29:35:30, 10.39s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 152/10400 [39:48<28:57:19, 10.17s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 153/10400 [39:58<28:44:30, 10.10s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 154/10400 [40:08<28:42:19, 10.09s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   1%|▏         | 155/10400 [40:19<29:34:46, 10.39s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 156/10400 [40:29<29:10:39, 10.25s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 157/10400 [40:41<30:54:07, 10.86s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 158/10400 [40:53<31:50:25, 11.19s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 159/10400 [41:03<30:57:14, 10.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 160/10400 [41:15<32:07:36, 11.29s/it]Human learning:   2%|▏         | 161/10400 [41:25<31:03:41, 10.92s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 162/10400 [41:43<36:40:34, 12.90s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 163/10400 [41:53<34:17:19, 12.06s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 164/10400 [42:03<32:51:08, 11.55s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 165/10400 [42:14<31:36:28, 11.12s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 166/10400 [42:27<33:45:40, 11.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 167/10400 [42:37<32:19:33, 11.37s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '282' performs emergency braking on lane '31794#6_0' with decel=9.00, wished=4.50, severity=1.00, time=860.00.
+Human learning:   2%|▏         | 168/10400 [43:07<48:08:53, 16.94s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '414' performs emergency braking on lane ':-9456_3_0' with decel=9.00, wished=4.50, severity=1.00, time=706.00.
+Human learning:   2%|▏         | 169/10400 [43:17<42:21:31, 14.90s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 170/10400 [43:28<38:22:37, 13.51s/it]Human learning:   2%|▏         | 171/10400 [43:42<39:27:47, 13.89s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 172/10400 [43:52<36:02:12, 12.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 173/10400 [44:03<33:51:32, 11.92s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 174/10400 [44:13<32:19:25, 11.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 175/10400 [44:27<34:30:49, 12.15s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 176/10400 [44:47<41:11:20, 14.50s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 177/10400 [44:57<37:28:42, 13.20s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 178/10400 [45:07<34:52:04, 12.28s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 179/10400 [45:18<34:09:40, 12.03s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 180/10400 [45:33<36:08:33, 12.73s/it]Human learning:   2%|▏         | 181/10400 [45:43<33:42:34, 11.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 182/10400 [45:55<34:02:24, 11.99s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 183/10400 [46:05<32:18:37, 11.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 184/10400 [46:14<30:51:51, 10.88s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 185/10400 [46:25<30:48:04, 10.86s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 186/10400 [46:35<30:11:46, 10.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 187/10400 [46:46<29:47:29, 10.50s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1391' performs emergency braking on lane '-31794#4_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Human learning:   2%|▏         | 188/10400 [46:56<29:20:45, 10.35s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 189/10400 [47:05<28:53:29, 10.19s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 190/10400 [47:16<29:01:52, 10.24s/it]Human learning:   2%|▏         | 191/10400 [47:28<30:45:23, 10.85s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 192/10400 [47:38<29:55:04, 10.55s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 193/10400 [47:48<29:24:40, 10.37s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 194/10400 [47:58<29:12:19, 10.30s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 195/10400 [48:08<29:22:42, 10.36s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 196/10400 [48:23<32:34:10, 11.49s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 197/10400 [48:37<34:38:38, 12.22s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 198/10400 [48:49<34:55:00, 12.32s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 199/10400 [48:59<32:58:18, 11.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 200/10400 [49:09<31:27:20, 11.10s/it]Human learning:   2%|▏         | 201/10400 [49:19<30:15:39, 10.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 202/10400 [49:32<32:35:47, 11.51s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 203/10400 [49:43<31:38:56, 11.17s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 204/10400 [49:57<34:07:15, 12.05s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 205/10400 [50:06<32:12:44, 11.37s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 206/10400 [50:16<30:53:54, 10.91s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 207/10400 [50:36<38:08:42, 13.47s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 208/10400 [50:45<35:00:05, 12.36s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 209/10400 [50:56<33:03:53, 11.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 210/10400 [51:11<36:09:50, 12.78s/it]Human learning:   2%|▏         | 211/10400 [51:21<33:42:27, 11.91s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 212/10400 [51:31<32:11:39, 11.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 213/10400 [51:41<30:59:05, 10.95s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 214/10400 [51:51<30:11:44, 10.67s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 215/10400 [52:01<29:30:03, 10.43s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 216/10400 [52:18<34:57:23, 12.36s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 217/10400 [52:31<35:35:05, 12.58s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 218/10400 [52:40<33:13:00, 11.74s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 219/10400 [52:51<31:56:08, 11.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 220/10400 [53:01<30:48:04, 10.89s/it]Human learning:   2%|▏         | 221/10400 [53:11<30:09:26, 10.67s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 222/10400 [53:21<29:37:08, 10.48s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 223/10400 [53:31<29:08:59, 10.31s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1381' performs emergency braking on lane '31794#5_1' with decel=9.00, wished=4.50, severity=1.00, time=2285.00.
+Human learning:   2%|▏         | 224/10400 [53:40<28:36:46, 10.12s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 225/10400 [53:53<30:27:20, 10.78s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 226/10400 [54:03<29:42:59, 10.52s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 227/10400 [54:13<29:08:25, 10.31s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 228/10400 [54:25<31:24:18, 11.11s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 229/10400 [54:35<30:21:49, 10.75s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1400' performs emergency braking on lane '-31794#4_1' with decel=9.00, wished=4.50, severity=1.00, time=2411.00.
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 230/10400 [54:45<29:23:58, 10.41s/it]Human learning:   2%|▏         | 231/10400 [54:55<28:56:56, 10.25s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 232/10400 [55:08<31:33:33, 11.17s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 233/10400 [55:18<30:22:48, 10.76s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 234/10400 [55:28<29:37:51, 10.49s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 235/10400 [55:38<29:18:05, 10.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 236/10400 [55:48<28:44:13, 10.18s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 237/10400 [55:58<28:34:35, 10.12s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 238/10400 [56:09<29:49:15, 10.56s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 239/10400 [56:19<29:23:47, 10.42s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 240/10400 [56:29<29:08:45, 10.33s/it]Human learning:   2%|▏         | 241/10400 [56:43<31:28:26, 11.15s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 242/10400 [56:57<34:24:46, 12.20s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 243/10400 [57:12<36:14:39, 12.85s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 244/10400 [57:22<33:56:18, 12.03s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 245/10400 [57:32<32:11:36, 11.41s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 246/10400 [57:42<31:02:52, 11.01s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 247/10400 [57:53<31:25:16, 11.14s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 248/10400 [58:03<30:09:16, 10.69s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 249/10400 [58:13<29:41:48, 10.53s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 250/10400 [58:23<28:58:50, 10.28s/it]Human learning:   2%|▏         | 251/10400 [58:33<28:38:36, 10.16s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 252/10400 [58:43<28:48:35, 10.22s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 253/10400 [58:52<28:13:56, 10.02s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 254/10400 [59:08<32:50:11, 11.65s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 255/10400 [59:21<34:11:49, 12.14s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 256/10400 [59:31<32:36:44, 11.57s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 257/10400 [59:43<32:47:50, 11.64s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 258/10400 [59:53<31:16:20, 11.10s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▏         | 259/10400 [1:00:03<30:20:25, 10.77s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   2%|▎         | 260/10400 [1:00:13<29:48:05, 10.58s/it]Human learning:   3%|▎         | 261/10400 [1:00:23<29:17:36, 10.40s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1683' performs emergency braking on lane ':-9456_3_0' with decel=9.00, wished=4.50, severity=1.00, time=2713.00.
+Human learning:   3%|▎         | 262/10400 [1:00:33<28:58:12, 10.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 263/10400 [1:00:43<28:45:43, 10.21s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 264/10400 [1:00:55<30:10:44, 10.72s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 265/10400 [1:01:09<33:01:34, 11.73s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 266/10400 [1:01:19<31:26:39, 11.17s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 267/10400 [1:01:35<35:30:16, 12.61s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 268/10400 [1:01:45<32:50:28, 11.67s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '282' performs emergency braking on lane ':-9456_3_0' with decel=9.00, wished=4.50, severity=1.00, time=473.00.
+Human learning:   3%|▎         | 269/10400 [1:01:56<32:49:00, 11.66s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 270/10400 [1:02:06<31:10:32, 11.08s/it]Human learning:   3%|▎         | 271/10400 [1:02:16<30:15:48, 10.76s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 272/10400 [1:02:26<29:29:24, 10.48s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 273/10400 [1:02:36<28:55:43, 10.28s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 274/10400 [1:02:45<28:31:58, 10.14s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 275/10400 [1:02:55<28:11:46, 10.03s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 276/10400 [1:03:05<28:08:08, 10.00s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 277/10400 [1:03:17<30:03:19, 10.69s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 278/10400 [1:03:27<29:10:34, 10.38s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 279/10400 [1:03:37<28:50:58, 10.26s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 280/10400 [1:03:48<29:30:55, 10.50s/it]Human learning:   3%|▎         | 281/10400 [1:03:58<29:23:09, 10.45s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 282/10400 [1:04:11<31:07:59, 11.08s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1400' performs emergency braking on lane ':-28210_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2411.00.
+Human learning:   3%|▎         | 283/10400 [1:04:21<30:01:42, 10.69s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1391' performs emergency braking on lane '-31794#4_1' with decel=9.00, wished=4.50, severity=1.00, time=2413.00.
+Human learning:   3%|▎         | 284/10400 [1:04:32<30:52:30, 10.99s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 285/10400 [1:04:42<29:59:11, 10.67s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 286/10400 [1:04:52<29:14:01, 10.41s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 287/10400 [1:05:04<30:43:21, 10.94s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 288/10400 [1:05:14<29:40:42, 10.57s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 289/10400 [1:05:24<28:55:39, 10.30s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 290/10400 [1:05:34<28:38:12, 10.20s/it]Human learning:   3%|▎         | 291/10400 [1:05:43<28:19:32, 10.09s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 292/10400 [1:05:54<28:18:54, 10.08s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 293/10400 [1:06:04<28:16:57, 10.07s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 294/10400 [1:06:15<29:34:09, 10.53s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Vehicle '1400' performs emergency braking on lane ':-13372_6_1' with decel=9.00, wished=4.50, severity=1.00, time=2411.00.
+Human learning:   3%|▎         | 295/10400 [1:06:25<29:01:21, 10.34s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 296/10400 [1:06:35<28:53:00, 10.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 297/10400 [1:06:46<29:27:27, 10.50s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 298/10400 [1:06:56<28:44:43, 10.24s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 299/10400 [1:07:06<28:44:38, 10.24s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   3%|▎         | 300/10400 [1:07:16<28:29:00, 10.15s/it]Traceback (most recent call last):
+  File "/app/scripts/mappo_clusters.py", line 846, in <module>
+    main()
+  File "/app/scripts/mappo_clusters.py", line 615, in main
+    env.mutation(disable_human_learning = not should_humans_adapt, mutation_start_percentile = -1)
+  File "/tmp/onur_venv3/lib/python3.10/site-packages/routerl/environment/environment.py", line 696, in mutation
+    self._initialize_machine_agents()
+  File "/tmp/onur_venv3/lib/python3.10/site-packages/routerl/environment/environment.py", line 446, in _initialize_machine_agents
+    self.observation_obj = self.get_observation_function()
+  File "/tmp/onur_venv3/lib/python3.10/site-packages/routerl/environment/environment.py", line 1096, in get_observation_function
+    raise ValueError('[MODEL INVALID] Unrecognized observation type: ' + observation_type)
+ValueError: [MODEL INVALID] Unrecognized observation type: trip_info_eta_mask_norm_one_hot
+Human learning:   3%|▎         | 300/10400 [1:07:16<37:45:02, 13.46s/it]
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).

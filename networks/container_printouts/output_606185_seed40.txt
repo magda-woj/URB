@@ -1,0 +1,70 @@
+--- Installing dependencies ---
+--- Running main.py ---
+### STARTING EXPERIMENT ###
+Algorithm: MAPPO
+Experiment ID: test
+Network: luxembourg_hesperange_small
+Environment seed: 44
+Algorithm config: config1_medium
+Environment config: clusters-eta-mask-one-hot
+Task config: selfish_40
+Requested route set: luxembourg_hesperange_small-default-kmeans-4
+Shuffle: False
+Device is:  cpu
+Route set: luxembourg_hesperange_small-default-kmeans-4
+[ClusteredRoutesLoader] Loaded 261 OD pairs across 4 action slots
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/test/paths.csv
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/test/routes.csv
+[ClusteredRoutesLoader] Exported 947 routes to /scratch/tmp/wojtowicz/test/route.rou.xml
+[ClusteredRoutesLoader] Loaded action masks for 261 OD pairs from ../networks/luxembourg_hesperange_small/clustered_routes/luxembourg_hesperange_small-default-kmeans-4/luxembourg_hesperange_small_action_masks.csv
+[CONFIRMED] Environment variable exists: SUMO_HOME
+[SUCCESS] Added module directory: /usr/share/sumo/tools
+ Retrying in 1 seconds
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+
+    ----------------------------------------------------
+                    Agents in traffic
+    ----------------------------------------------------
+    Total agents           | 1693
+    Human agents           | 1693
+    AV agents              | 0
+    ----------------------------------------------------
+    
+Human learning:   0%|          | 0/10400 [00:00<?, ?it/s]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 1/10400 [02:41<467:02:00, 161.68s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Human learning:   0%|          | 2/10400 [04:47<405:46:12, 140.49s/it]Warning: Could not set locale to 'C'.
+Error: File '../networks/luxembourg_hesperange_small/luxembourg_hesperange_small.net.xml' is not accessible (No such file or directory).
+Quitting (on error).
+corrupted size vs. prev_size while consolidating
+Traceback (most recent call last):
+  File "/app/scripts/mappo_clusters.py", line 846, in <module>
+    main()
+  File "/app/scripts/mappo_clusters.py", line 611, in main
+    env.step()
+  File "/app/myenv/lib/python3.10/site-packages/routerl/environment/environment.py", line 575, in step
+    self.simulation_loop(machine_action=0, machine_id=0)
+  File "/app/myenv/lib/python3.10/site-packages/routerl/environment/environment.py", line 881, in simulation_loop
+    travel_times = self._help_step(self.actions_timestep)
+  File "/app/myenv/lib/python3.10/site-packages/routerl/environment/environment.py", line 726, in _help_step
+    self.simulator.add_vehicle(action_dict)
+  File "/app/myenv/lib/python3.10/site-packages/routerl/environment/simulator.py", line 586, in add_vehicle
+    self.sumo_connection.vehicle.add(vehID=str(act_dict[kc.AGENT_ID]),
+  File "/app/myenv/lib/python3.10/site-packages/traci/_vehicle.py", line 1479, in add
+    self._setCmd(tc.ADD_FULL, vehID, "t" + (12 * "s") + "ii", 14,
+  File "/app/myenv/lib/python3.10/site-packages/traci/domain.py", line 166, in _setCmd
+    self._connection._sendCmd(self._cmdSetID, varID, objectID, format, *values)
+  File "/app/myenv/lib/python3.10/site-packages/traci/connection.py", line 232, in _sendCmd
+    return self._sendExact()
+  File "/app/myenv/lib/python3.10/site-packages/traci/connection.py", line 137, in _sendExact
+    raise FatalTraCIError("Connection closed by SUMO.")
+traci.exceptions.FatalTraCIError: Connection closed by SUMO.
+Human learning:   0%|          | 2/10400 [04:48<417:03:08, 144.39s/it]
