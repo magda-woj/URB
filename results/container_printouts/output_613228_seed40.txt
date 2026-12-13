@@ -1,0 +1,94 @@
+--- Installing dependencies ---
+--- Running main.py ---
+### STARTING EXPERIMENT ###
+Algorithm: MAPPO
+Experiment ID: test
+Network: luxembourg_south_bonnevoie_no_segmented_humans
+Environment seed: 44
+Algorithm config: config1
+Environment config: clusters-eta-mask-one-hot
+Task config: social_40
+Requested route set: network default
+Shuffle: False
+Device is:  cpu
+Route set: human0-kmeans-4
+[ClusteredRoutesLoader] Loaded 700 OD pairs across 4 action slots
+[ClusteredRoutesLoader] Exported 2701 routes to /scratch/tmp/wojtowicz/test/paths.csv
+[ClusteredRoutesLoader] Exported 2701 routes to /scratch/tmp/wojtowicz/test/routes.csv
+[ClusteredRoutesLoader] Exported 2701 routes to /scratch/tmp/wojtowicz/test/route.rou.xml
+[ClusteredRoutesLoader] Loaded action masks for 700 OD pairs from ../networks/luxembourg_south_bonnevoie_no_segmented_humans/clustered_routes/human0-kmeans-4/luxembourg_south_bonnevoie_no_segmented_humans_action_masks.csv
+[CONFIRMED] Environment variable exists: SUMO_HOME
+[SUCCESS] Added module directory: /usr/share/sumo/tools
+ Retrying in 1 seconds
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+
+    ----------------------------------------------------
+                    Agents in traffic
+    ----------------------------------------------------
+    Total agents           | 3063
+    Human agents           | 3063
+    AV agents              | 0
+    ----------------------------------------------------
+    
+Human learning:   0%|          | 0/4400 [00:00<?, ?it/s]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 1/4400 [01:45<128:56:59, 105.53s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 2/4400 [02:26<82:30:15, 67.53s/it]  Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 3/4400 [02:59<63:09:51, 51.72s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 4/4400 [03:27<51:43:36, 42.36s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 5/4400 [03:52<44:18:08, 36.29s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 6/4400 [04:19<40:22:29, 33.08s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 7/4400 [04:43<36:32:19, 29.94s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 8/4400 [05:06<33:57:11, 27.83s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 9/4400 [05:30<32:25:52, 26.59s/it]Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Warning: Vehicle '1853' performs emergency braking on lane '-31818#23_1' with decel=9.00, wished=4.50, severity=1.00, time=1905.00.
+Warning: Vehicle '2761' performs emergency braking on lane ':-4952_3_1' with decel=9.00, wished=4.50, severity=1.00, time=2690.00.
+Warning: Could not set locale to 'C'.
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+pj_obj_create: Cannot find proj.db
+Warning: Unused states in tlLogic '-10258', program '1' in phase 0 after tl-index 7
+Human learning:   0%|          | 10/4400 [06:12<38:05:15, 31.23s/it]
